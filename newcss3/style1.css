@@ -1,0 +1,62 @@
+body {
+    background-color: orange;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+}
+h1 {
+    font-size: 40px;
+    color:darkblue
+}
+p {
+    font-size: 20px;
+    color:aliceblue
+}
+.quadrato{
+    width: 200px;
+    height: 200px;
+    background-color: crimson;
+    margin-top: 20px;
+}
+@media (max-width:390px) {
+       .quadrato {
+        background-color:blue;
+    }
+    h1 {
+        font-size: 20px;
+        color: yellow;
+    }
+    p {
+        font-size: 14px;
+        color:black
+    }
+    .quadrato {
+        color:blue;
+    }
+}
+@media (min-width: 600px) {
+    .quadrato {
+        background-color: aqua;
+    }
+    h1 {
+        font-size: 40px;
+        color: green;
+    }
+    p {
+        font-size: 18px;
+        color:black
+    }
+   
+}
+@media (min-width: 1024px) {
+    .quadrato {
+        background-color: purple;
+    }
+  h1 {
+        font-size: 60px;
+        color:blue;
+    }
+    p {
+        font-size: 22px;
+        color:black
+     }
+    }
